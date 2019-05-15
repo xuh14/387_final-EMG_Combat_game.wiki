@@ -30,7 +30,17 @@ First of all, the game is designed for 2 players to play or one player uses two 
 * six 3M electrodes
 * three LEDS
 
+Wiring:
+
+* Install Touchscreen on Arduino Mega
+* Install EMG shields on Arduino Uno
+* Connect pin D7, D8, D9 from Uno to LED positive lead
+* UNO GND to Led GND, UNO GND to Mega GND
+* UNO D6 to Mega D44, UNO D5 to Mega D46
+
 EMG signal can be recorded by measuring voltage difference between the beginning and end of a muscle. Connect the black lead to ground, such as elbow that does not have EMG signal passed through. Red lead attaches at the beginning of the muscle, and white lead attaches at the end of the muscle as shown in the figure.
+
+Calibration can be done following the LED sequence. RYB lighting sequence represents calibration started. Red LED flashes for rest state calibration, Blue LED flashes for full strength calibration. Muscle up or rest only when Yellow LED lights up and ends when it turns off. BYR lighting sequence represents calibration finished.
 
 
 ## Implementation
@@ -56,7 +66,6 @@ Arduino Mega communicates with Uno uses PWM functions. pulseIn() will return pul
 By playing, several people have said the game is not easy as it seems. People get tired and the reason is not to maintain the strength but to maintain certain strength acceleration level. EMG signal, controls how much strength will be triggered from the muscle but will not stay unchanged even strength level is fixed. It will decay down as the figure shown. 
 
 Therefore, through one way of playing, maintain muscle level within the desired position requires constant trigger of the muscle that will practice muscle trigger speed sent to the muscle, which can practice muscle responses. Another way of playing requires proportional increase of "will" of strength to maintain in the desired position. EMG signal can be viewed as the acceleration of muscle strength, and through this way, muscle endurance and strength control can increase.
-
 
 
 
