@@ -1,5 +1,3 @@
-Welcome to the 387_final-EMG_Combat_game wiki!
-
 ## **Acknowledgement**
 
 As we know, improving muscle strength is one of the goals people go to gym, and doing exercises can encourage muscle growth by breaking muscle tissues and through regenerating muscle size can increase. However, muscle strength is not solely depended only on muscle size, but also related to EMG signal that sent from the brain down the spiral to the muscle tissues, which represents muscle control. It is basically the "will" that triggers muscle contraction or release. The more "will" people put in to move a muscle, more muscle tissues will be triggered and thus increase strength. 
