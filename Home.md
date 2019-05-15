@@ -33,21 +33,21 @@ three LEDS
 EMG signal can be recorded by measuring voltage difference between the beginning and end of a muscle. Connect the black lead to ground, such as elbow that does not have EMG signal passed through. Red lead attaches at the beginning of the muscle, and white lead attaches at the end of the muscle as shown in the figure.
 
 
-## Implementation:
+## Implementation
 
-### Collect EMG signal 
+### Collect EMG signal:
 
 muscle_emg_process.ino
 
 Two EMG shield will be stacked on each other on the Arduino Uno. It outputs voltage level to A0 and A1 and has embedded differential & instrumental amplifier for data processing. The program, muscle_emg_process.ino, will do post processing with calibration, finding power and doing averaging filter. Using power instead of voltage is essential for success of the game because the raw data is an alternating voltage up and down around 300 mV. The offset(-300) is added in the program to make sure the low muscle level is around 0 V. With pow(voltage, 2), power can be found and calibration process will collect the low muscle level EMG signal and max muscle level EMG signal for which players need to rest or muscle up at full strength. Cheating in this process will result into less effect of game for training brain EMG management. For both the loop voltage reading and calibration, the output power is the average power from 50 samples read from A0 and A1. Besides, another circular averaging filter is used for smoothing the power output from the last stage. Larger array size introduces more latency but make it easier to maintain muscle level and thus make the game less difficult. Here, CIRARR_SIZE = 10 is used. 
 
-### Game Design
+### Game Design:
 
 Combat 101.ino
 
 The game UI is implemented using Touchscreen with an Arduino Mega. Libraries, <MCUFRIEND_kbv.h>, <TouchScreen.h>, are used to draw objects and sense touches on the screen. It contains a welcome page, a main game page, and a game over page. At setup, the general still frame will be drawn using fillRect() function and text is displayed using print() function. In main loop, frame will be updated at maximum processing speed of Arduino Mega in each loop and will make uses of many methods to update muscle level, life, or timers. 
 
-### Communication
+### Communication:
 
 Arduino Mega communicates with Uno uses PWM functions. pulseIn() will return pulse length received from pin 44 and 46 on mega and thus muscle level can be sent with analogWrite() on D5 and D6 and received by Mega, which the pulse length maps to muscle strength percentage from 0 to 100. 
 
