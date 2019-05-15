@@ -19,6 +19,7 @@ First of all, the game is designed for 2 players to play or one player uses two 
 
 ## Equipment and preparation
 
+### Equipment:
 * Arduino Mega 2560
 * Arduino Uno
 * Two Olimex Arduino EMG shield
@@ -30,8 +31,7 @@ First of all, the game is designed for 2 players to play or one player uses two 
 * six 3M electrodes
 * three LEDS
 
-Wiring:
-
+### Wiring:
 * Install Touchscreen on Arduino Mega
 * Install EMG shields on Arduino Uno
 * Connect pin D7, D8, D9 from Uno to LED positive lead
