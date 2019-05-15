@@ -19,7 +19,7 @@ First of all, the game is designed for 2 players to play or one player uses two 
 
 ## Equipment and preparation
 
-Arduino Mega 2560
+Arduino Mega 2560\n
 Arduino Uno
 Two Olimex Arduino EMG shield
 HiLetgo Micro SD Card adapter
