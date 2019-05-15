@@ -33,9 +33,6 @@ First of all, the game is designed for 2 players to play or one player uses two 
 * Arduino Mega 2560
 * Arduino Uno
 * Two Olimex Arduino EMG shield
-* HiLetgo Micro SD Card adapter
-* LM386N audio amplifier
-* Gikfun 8ohms audio speaker
 * Uno 2.8 TFT TouchScreen
 * two EMG lead cables
 * six 3M electrodes
