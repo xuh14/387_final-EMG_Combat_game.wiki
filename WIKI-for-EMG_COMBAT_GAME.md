@@ -19,7 +19,7 @@ First of all, the game is designed for 2 players to play or one player uses two 
 * After reading rules from Welcome Page, press screen to proceed
 * Muscle up or down to reaches the desired position 
 * Maintain at that position until timer ends
-* Process screen to restart when finish
+* Press screen to restart when finish
 
 ### Win rules:
 
