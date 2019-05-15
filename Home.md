@@ -68,6 +68,8 @@ Combat 101.ino
 
 The game UI is implemented using Touchscreen with an Arduino Mega. Libraries, <MCUFRIEND_kbv.h>, <TouchScreen.h>, are used to draw objects and sense touches on the screen. It contains a welcome page, a main game page, and a game over page. At setup, the general still frame will be drawn using fillRect() function and text is displayed using print() function. In main loop, frame will be updated at maximum processing speed of Arduino Mega in each loop and will make uses of many methods to update muscle level, life, or timers. 
 ![](https://github.com/xuh14/387_final-EMG_Combat_game/blob/master/welcome_page.JPG)
+![](https://github.com/xuh14/387_final-EMG_Combat_game/blob/master/main_page.JPG)
+![](https://github.com/xuh14/387_final-EMG_Combat_game/blob/master/end_page.JPG)
 
 ### Communication:
 
@@ -80,6 +82,5 @@ By playing, several people have said the game is not easy as it seems. People ge
 Therefore, through one way of playing, maintain muscle level within the desired position requires constant trigger of the muscle that will practice muscle trigger speed sent to the muscle, which can practice muscle responses. Another way of playing requires proportional increase of "will" of strength to maintain in the desired position. EMG signal can be viewed as the acceleration of muscle strength, and through this way, muscle endurance and strength control can increase.
 
 ## Cost & Power Consumption
-
 
 
