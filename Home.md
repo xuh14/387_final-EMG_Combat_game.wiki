@@ -69,6 +69,8 @@ By playing, several people have said the game is not easy as it seems. People ge
 
 Therefore, through one way of playing, maintain muscle level within the desired position requires constant trigger of the muscle that will practice muscle trigger speed sent to the muscle, which can practice muscle responses. Another way of playing requires proportional increase of "will" of strength to maintain in the desired position. EMG signal can be viewed as the acceleration of muscle strength, and through this way, muscle endurance and strength control can increase.
 
+## Cost & Power Consumption
+
 
 
 
