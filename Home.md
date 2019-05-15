@@ -50,7 +50,7 @@ The game UI is implemented using Touchscreen with an Arduino Mega. Libraries, <M
 
 Arduino Mega communicates with Uno uses PWM functions. pulseIn() will return pulse length received from pin 44 and 46 on mega and thus muscle level can be sent with analogWrite() on D5 and D6 and received by Mega, which the pulse length maps to muscle strength percentage from 0 to 100. 
 
-##Achievement
+## Achievement
 
 By playing, several people have said the game is not easy as it seems. People get tired and the reason is not to maintain the strength but to maintain certain strength acceleration level. EMG signal, controls how much strength will be triggered from the muscle but will not stay unchanged even strength level is fixed. It will decay down as the figure shown. 
 
