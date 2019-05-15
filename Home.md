@@ -34,7 +34,7 @@ EMG signal can be recorded by measuring voltage difference between the beginning
 
 ## Implementation:
 
-### Collect EMG signal 
+###Collect EMG signal 
 
 muscle_emg_process.ino
 
