@@ -42,6 +42,8 @@ First of all, the game is designed for 2 players to play or one player uses two 
 * six 3M electrodes
 * three LEDS
 
+![](https://github.com/xuh14/387_final-EMG_Combat_game/blob/master/IMG_3412.JPG)
+
 ### Wiring:
 * Install Touchscreen on Arduino Mega
 * Install EMG shields on Arduino Uno
