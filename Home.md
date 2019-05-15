@@ -38,8 +38,10 @@ First of all, the game is designed for 2 players to play or one player uses two 
 * UNO GND to Led GND, UNO GND to Mega GND
 * UNO D6 to Mega D44, UNO D5 to Mega D46
 
+### Connect leads:
 EMG signal can be recorded by measuring voltage difference between the beginning and end of a muscle. Connect the black lead to ground, such as elbow that does not have EMG signal passed through. Red lead attaches at the beginning of the muscle, and white lead attaches at the end of the muscle as shown in the figure.
 
+### Calibration:
 Calibration can be done following the LED sequence. RYB lighting sequence represents calibration started. Red LED flashes for rest state calibration, Blue LED flashes for full strength calibration. Muscle up or rest only when Yellow LED lights up and ends when it turns off. BYR lighting sequence represents calibration finished.
 
 
