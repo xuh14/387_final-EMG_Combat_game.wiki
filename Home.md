@@ -49,10 +49,10 @@ First of all, the game is designed for 2 players to play or one player uses two 
 
 ### Connect leads:
 EMG signal can be recorded by measuring voltage difference between the beginning and end of a muscle. Connect the black lead to ground, such as elbow that does not have EMG signal passed through. Red lead attaches at the beginning of the muscle, and white lead attaches at the end of the muscle as shown in the figure.
+![](https://github.com/xuh14/387_final-EMG_Combat_game/blob/master/attach_lead.JPG)
 
 ### Calibration:
 Calibration can be done following the LED sequence. RYB lighting sequence represents calibration started. Red LED flashes for rest state calibration, Blue LED flashes for full strength calibration. Muscle up or rest only when Yellow LED lights up and ends when it turns off. BYR lighting sequence represents calibration finished.
-
 
 ## Implementation
 
@@ -82,5 +82,4 @@ By playing, several people have said the game is not easy as it seems. People ge
 Therefore, through one way of playing, maintain muscle level within the desired position requires constant trigger of the muscle that will practice muscle trigger speed sent to the muscle, which can practice muscle responses. Another way of playing requires proportional increase of "will" of strength to maintain in the desired position. EMG signal can be viewed as the acceleration of muscle strength, and through this way, muscle endurance and strength control can increase.
 
 ## Cost & Power Consumption
-
 
