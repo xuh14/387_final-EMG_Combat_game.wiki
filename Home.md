@@ -4,6 +4,8 @@ Welcome to the 387_final-EMG_Combat_game wiki!
 
 As we know, improving muscle strength is one of the goals people go to gym, and doing exercises can encourage muscle growth by breaking muscle tissues and through regenerating muscle size can increase. However, muscle strength is not solely depended only on muscle size, but also related to EMG signal that sent from the brain down the spiral to the muscle tissues, which represents muscle control. It is basically the "will" that triggers muscle contraction or release. The more "will" people put in to move a muscle, more muscle tissues will be triggered and thus increase strength. 
 
+![](https://github.com/xuh14/387_final-EMG_Combat_game/blob/master/Motor-Neuron-Blog.png)
+
 We can increase muscle size through exercises, but what about practicing EMG signal? Because it is hard to visualize or feel the electricity sent from brain, the project proposed a way to practice the "will" to move a muscle by designing a game uses muscle sensors to collect EMG signals for which to play the game requires uses of muscle EMG activities. The game is called "COMBAT 101".
 
 
@@ -82,4 +84,3 @@ By playing, several people have said the game is not easy as it seems. People ge
 Therefore, through one way of playing, maintain muscle level within the desired position requires constant trigger of the muscle that will practice muscle trigger speed sent to the muscle, which can practice muscle responses. Another way of playing requires proportional increase of "will" of strength to maintain in the desired position. EMG signal can be viewed as the acceleration of muscle strength, and through this way, muscle endurance and strength control can increase.
 
 ## Cost & Power Consumption
-
