@@ -12,9 +12,10 @@ We can increase muscle size through exercises, but what about practicing EMG sig
 First of all, the game is designed for 2 players to play or one player uses two different muscles to practice EMG signal management in brain. For the game, each player has 100 life, and has a corresponding combat zone used to display EMG signal level from muscle sensors. 100% EMG level will fill the zone and the zone will be empty for 0% EMG level. In the combat zone, there will be another zone represents desired muscle level. Its location and width will be randomly assigned at each turn. At the start of each turn, there also will be a general count-down counter that has time randomized in range from 2s to 5s. When it reaches 0, the current turn ends. Another hold counter will record how long each player maintains within the desired EMG range in each turn. As been said, the player goal, thus is to reach certain muscle level displayed as the inner bar and maintain that level with muscle for as long as possible until the next turn starts.
 
 ### Win rules:
-1. If the player didn't reach the desired location before the count-down counter reaches 0, 10 life will be deducted. 
-2. If player1 hold time is greater than player2 hold time, player2 will lose 5 life and vise versa.
-3. Who stands while the other loses all life wins the game.
+
+* If the player didn't reach the desired location before the count-down counter reaches 0, 10 life will be deducted. 
+* If player1 hold time is greater than player2 hold time, player2 will lose 5 life and vise versa.
+* Who stands while the other loses all life wins the game.
 
 ## Equipment and preparation
 
@@ -34,7 +35,7 @@ EMG signal can be recorded by measuring voltage difference between the beginning
 
 ## Implementation:
 
-###Collect EMG signal 
+### Collect EMG signal 
 
 muscle_emg_process.ino
 
