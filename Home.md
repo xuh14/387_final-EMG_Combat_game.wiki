@@ -67,7 +67,7 @@ Two EMG shield will be stacked on each other on the Arduino Uno. It outputs volt
 Combat 101.ino
 
 The game UI is implemented using Touchscreen with an Arduino Mega. Libraries, <MCUFRIEND_kbv.h>, <TouchScreen.h>, are used to draw objects and sense touches on the screen. It contains a welcome page, a main game page, and a game over page. At setup, the general still frame will be drawn using fillRect() function and text is displayed using print() function. In main loop, frame will be updated at maximum processing speed of Arduino Mega in each loop and will make uses of many methods to update muscle level, life, or timers. 
-![](https://github.com/xuh14/387_final-EMG_Combat_game/blob/master/welcome page.JPG)
+![](https://github.com/xuh14/387_final-EMG_Combat_game/blob/master/welcome_page.JPG)
 
 ### Communication:
 
