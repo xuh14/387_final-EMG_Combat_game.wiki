@@ -91,4 +91,4 @@ Therefore, through one way of playing, maintain muscle level within the desired 
 
 
 ## Demo Video:
-[![DEMO](https://img.youtube.com/vi/YPe3arsAANY/0.jpg)](https://www.youtube.com/watch?v=https://youtu.be/YPe3arsAANY)
+[![DEMO](https://img.youtube.com/vi/YPe3arsAANY/0.jpg)](https://www.youtube.com/watch?v=YPe3arsAANY)
